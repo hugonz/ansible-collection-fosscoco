@@ -1,0 +1,7 @@
+# ansible-test's results and environments
+tests/output/
+# Built collections (ansible-galaxy collection build)
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,25 @@
+---
+namespace: hugonz
+name: fosscoco
+version: 0.2.0
+readme: README.md
+authors:
+  - Hugo F. Gonzalez (@hugonz)
+description: Manage a FOSSCOCO installation through its admin API (accounts, owned maps, site-wide settings).
+license:
+  - GPL-3.0-or-later
+tags:
+  - fosscoco
+  - provisioning
+  - api
+dependencies: {}
+repository: https://github.com/hugonz/ansible-collection-fosscoco
+documentation: https://github.com/hugonz/ansible-collection-fosscoco#readme
+homepage: https://github.com/hugonz/ansible-collection-fosscoco
+issues: https://github.com/hugonz/ansible-collection-fosscoco/issues
+build_ignore:
+  - .github
+  - .gitignore
+  - changelogs/fragments
+  - tests/output
+  - '*.tar.gz'

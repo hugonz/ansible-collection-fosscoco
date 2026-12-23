@@ -1,0 +1,22 @@
+---
+ancestor: null
+releases:
+  0.1.0:
+    changes:
+      release_summary: The first release, with accounts and owned maps.
+    modules:
+      - description: An account on a FOSSCOCO installation
+        name: account
+        namespace: ''
+      - description: An owned map on a FOSSCOCO installation
+        name: map
+        namespace: ''
+    release_date: '2026-12-19'
+  0.2.0:
+    changes:
+      release_summary: Site-wide settings, and the collection's own repository.
+    modules:
+      - description: A FOSSCOCO installation's site-wide settings
+        name: configure_instance
+        namespace: ''
+    release_date: '2026-12-23'

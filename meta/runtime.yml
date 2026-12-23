@@ -1,0 +1,8 @@
+---
+requires_ansible: ">=2.16.0"
+action_groups:
+  # module_defaults: group/hugonz.fosscoco.api sets url and credentials once.
+  api:
+    - account
+    - configure_instance
+    - map
