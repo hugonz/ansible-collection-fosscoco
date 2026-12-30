@@ -4,5 +4,6 @@ action_groups:
   # module_defaults: group/hugonz.fosscoco.api sets url and credentials once.
   api:
     - account
+    - account_info
     - configure_instance
     - map
