@@ -7,3 +7,4 @@ action_groups:
     - account_info
     - configure_instance
     - map
+    - map_info

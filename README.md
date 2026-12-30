@@ -12,6 +12,7 @@ check and diff modes.
 | `hugonz.fosscoco.account` | An account, found by its e-mail address: created with a display name, renamed, or deleted. |
 | `hugonz.fosscoco.account_info` | The accounts, or those with an address or at a domain: their ids, names, addresses, sign-in methods, sessions and where they are. Changes nothing. |
 | `hugonz.fosscoco.map` | An owned map at an address: its owners, invited addresses, who may enter, its floor plan; or deleted. |
+| `hugonz.fosscoco.map_info` | The maps, or those with a name or whose name fits a pattern (`acme-*`): who is in each and, for owned maps, their owners, invited addresses, access and plan. Changes nothing. |
 | `hugonz.fosscoco.configure_instance` | Any of the site-wide settings of the admin dashboard: the site's name, guests, people per map, who may create accounts and maps, the default floor plan, the theme, kept chat, cameras. |
 
 Each module's documentation, with every option and its values:
