@@ -25,7 +25,7 @@ ACCOUNTS = [
     account("b2", "Ana", ("email", "Ana@Example.com", 1)),
     account("a1", "Ana G", ("google", "ana@example.com", 1), sessions=(1766512800.0, 1766600000.0),
             online=(("acme", "lobby"),)),
-    account("c3", "Bo", ("email", "bo@example.com", 1), ("google", "bo@gmail.com", 1)),
+    account("c3", "Bo", ("email", "bo@example.com", 1), ("google", "bo@example.org", 1)),
     account("d4", "Cy", ("email", "cy@sub.example.com", 1)),
     account("e5", "Di", ("google", None, 0)),
 ]
@@ -37,7 +37,7 @@ def ids(text):
 
 def test_an_address_matches_every_account_that_has_it_case_ignored():
     assert ids("ANA@example.com") == ["a1", "b2"]       # both: told apart by id
-    assert ids(" bo@gmail.com ") == ["c3"]
+    assert ids(" bo@example.org ") == ["c3"]
     assert ids("nobody@example.com") == []
 
 
