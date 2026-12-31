@@ -150,9 +150,9 @@ import re
 from ansible.module_utils.basic import AnsibleModule
 
 from ..module_utils.api import Api, ApiError, api_argument_spec
+from ..module_utils.owned_maps import API, view
 
 SPLIT = re.compile(r"[\s,;]+")
-API = "/api/admin/owned-maps"
 
 
 def addresses(values: list[str] | None) -> list[str]:
@@ -162,20 +162,6 @@ def addresses(values: list[str] | None) -> list[str]:
         if part not in out:
             out.append(part)
     return out
-
-
-def view(detail: dict | None) -> dict:
-    if detail is None:
-        return {}
-    forced = detail["access"]["forced"]
-    return {
-        "name": detail["id"],
-        "owners": sorted(o["emails"][0] for o in detail["owners"] if o["emails"]),
-        "invitees": sorted(detail["members"]),
-        "access": forced or "owners",
-        "open": detail["access"]["open"],
-        "plan": detail["plan"],
-    }
 
 
 def owner_matches(owner: dict, email: str) -> bool:
