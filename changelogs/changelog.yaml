@@ -20,3 +20,17 @@ releases:
         name: configure_instance
         namespace: ''
     release_date: '2026-12-23'
+  0.3.0:
+    changes:
+      release_summary: Information about accounts and maps, to read before changing
+        them.
+    fragments:
+      - 0.3.0.yml
+    modules:
+      - description: Information about the accounts of a FOSSCOCO installation
+        name: account_info
+        namespace: ''
+      - description: Information about the maps of a FOSSCOCO installation
+        name: map_info
+        namespace: ''
+    release_date: '2026-12-30'
